@@ -1,10 +1,24 @@
 # MediSync
 
+<p align="center">
+  <img src="public/favicon.ico" alt="MediSync Logo" width="120" />
+</p>
+
 ## AI Powered Intelligent Clinical Triage and Decision Support Platform
 
 MediSync is a production grade clinical decision support system (CDSS) built for emergency departments, urgent care centers, and outpatient clinics. It combines real time large language model reasoning with deterministic clinical safety rules to help physicians make faster, more accurate diagnostic and triage decisions.
 
 The platform is designed to feel like something between OpenEvidence, Glass Health, and an AI powered emergency department triage tool. It does not replace doctors. Every prediction includes confidence scores, supporting evidence, and references to current clinical guidelines.
+
+### Application Views
+<p align="center">
+  <img src="public/screenshots/01_overview.png" width="48%" style="border-radius: 8px; margin: 4px;" alt="Overview View" />
+  <img src="public/screenshots/02_patient.png" width="48%" style="border-radius: 8px; margin: 4px;" alt="Patient Intake" />
+</p>
+<p align="center">
+  <img src="public/screenshots/03_reasoning.png" width="48%" style="border-radius: 8px; margin: 4px;" alt="AI Clinical Reasoning" />
+  <img src="public/screenshots/04_tools.png" width="48%" style="border-radius: 8px; margin: 4px;" alt="Decision Support Tools" />
+</p>
 
 ---
 
